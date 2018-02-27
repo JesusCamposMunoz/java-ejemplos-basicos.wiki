@@ -1,5 +1,7 @@
 # Welcome to the java-ejemplos-basicos wiki!
-
+%%information
+information box
+%%
 ===============
 JAVA SE 7 and 8
 ===============
